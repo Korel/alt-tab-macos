@@ -1,6 +1,6 @@
 name: Fork DMG on upstream release
 
-# Daily: when lwouis/alt-tab-macos publishes a v* tag we haven't built yet,
+# Every 6h: when lwouis/alt-tab-macos publishes a v* tag we haven't built yet,
 # cherry-pick our fork commit(s) onto that release commit, tag it fork-v<ver>,
 # and build an unsigned DMG from that tag. The tag carries upstream's release
 # code + our fork files; master is never modified. A cherry-pick conflict fails
@@ -8,7 +8,7 @@ name: Fork DMG on upstream release
 
 on:
   schedule:
-    - cron: '0 6 * * *' # daily at 06:00 UTC
+    - cron: '17 */6 * * *' # every 6h: macOS runners are often unavailable
   workflow_dispatch:
 
 permissions:
