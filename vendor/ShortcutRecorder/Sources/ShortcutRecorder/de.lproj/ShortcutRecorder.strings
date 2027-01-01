@@ -1,0 +1,14 @@
+"Space" = "Leertaste";
+"Shortcut" = "Tastaturkurzbefehl";
+"Empty" = "Leer";
+"Use old shortcut" = "Alte kurzbefehl benutzen";
+"Cancel recording" = "Aufnahme abbrechen";
+"Delete current shortcut" = "Aktuellen kurzbefehl löschen";
+"Type shortcut" = "Kurzbefehl eingeben";
+"Record Shortcut" = "Festlegen";
+"Click to record shortcut" = "Klicken, um kurzbefehl einzugeben";
+"Command" = "Befehlstaste";
+"Option" = "Wahltaste";
+"Shift" = "Umschalttaste";
+"Control" = "Steuerungstaste";
+"-" = "-";

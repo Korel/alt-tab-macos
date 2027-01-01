@@ -1,0 +1,14 @@
+"Space" = "Spatiebalk";
+"Shortcut" = "Toetscombinatie";
+"Empty" = "Leeg";
+"Use old shortcut" = "Gebruik vorige toetscombinatie";
+"Cancel recording" = "Opname annuleren";
+"Delete current shortcut" = "Huidige toetscombinatie verwijderen";
+"Type shortcut" = "Druk toetscombinatie in";
+"Record Shortcut" = "Instellen";
+"Click to record shortcut" = "Klik om de toetscombinatie op te nemen";
+"Command" = "Command";
+"Option" = "Option";
+"Shift" = "Shift";
+"Control" = "Control";
+"-" = "-";

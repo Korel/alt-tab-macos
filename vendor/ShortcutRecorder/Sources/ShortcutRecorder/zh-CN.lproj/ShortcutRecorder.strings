@@ -1,0 +1,14 @@
+"Space" = "空格";
+"Shortcut" = "快捷键";
+"Empty" = "空";
+"Use old shortcut" = "使用原来的快捷键";
+"Cancel recording" = "取消录音";
+"Delete current shortcut" = "删除当前快捷键";
+"Type shortcut" = "输入快捷键";
+"Record Shortcut" = "记录快捷键";
+"Click to record shortcut" = "点击记录快捷键";
+"Command" = "Command";
+"Option" = "Option";
+"Shift" = "Shift";
+"Control" = "Control";
+"-" = "-";

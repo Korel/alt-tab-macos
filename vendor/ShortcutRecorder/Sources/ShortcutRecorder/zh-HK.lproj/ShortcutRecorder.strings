@@ -1,0 +1,14 @@
+"Space" = "空白鍵";
+"Shortcut" = "快速鍵";
+"Empty" = "無內容";
+"Use old shortcut" = "使用舊的快速鍵";
+"Cancel recording" = "取消錄音";
+"Delete current shortcut" = "刪除當前快速鍵";
+"Type shortcut" = "輸入快速鍵";
+"Record Shortcut" = "記錄快速鍵";
+"Click to record shortcut" = "點擊以記錄快速鍵";
+"Command" = "Command";
+"Option" = "Option";
+"Shift" = "Shift";
+"Control" = "Control";
+"-" = "-";

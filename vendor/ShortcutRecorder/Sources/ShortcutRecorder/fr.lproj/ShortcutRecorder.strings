@@ -1,0 +1,14 @@
+"Space" = "Espace";
+"Shortcut" = "Raccourci";
+"Empty" = "Vide";
+"Use old shortcut" = "Utiliser l’ancien raccourci";
+"Cancel recording" = "Annuler l'enregistrement";
+"Delete current shortcut" = "Supprimer le raccourci actuel";
+"Type shortcut" = "Taper le raccourci";
+"Record Shortcut" = "Définir";
+"Click to record shortcut" = "Enregistrer le raccourci";
+"Command" = "Commande";
+"Option" = "Option";
+"Shift" = "Majuscule";
+"Control" = "Contrôle";
+"-" = "-";

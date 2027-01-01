@@ -1,0 +1,16 @@
+project: alt-tab-macos.xcodeproj
+# Check Debug-only calls before removing an apparently unused declaration.
+schemes:
+- Release
+index_exclude:
+  - vendor/**
+# `report_exclude`, NOT `index_exclude`: the private-API wrappers hold declarations the app deliberately
+# never calls, so reporting them is noise — but they also CALL things (`AXUIElement.swift` is in here and
+# uses `PublishedWindows`), and dropping them from the INDEX loses those references, which makes their
+# callees read as dead. Excluding them from indexing is how this report came to be mostly false positives.
+report_exclude:
+  - src/macos/api-wrappers/**
+# Every field of a Codable struct is "assigned but never used" to periphery: JSONEncoder reads them by
+# reflection, which it cannot see. Without this, the `--qa-state` / telemetry schemas alone are 30 false
+# positives, which is enough noise to make the whole report get ignored.
+retain_assign_only_properties: true

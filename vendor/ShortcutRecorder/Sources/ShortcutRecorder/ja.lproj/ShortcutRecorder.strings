@@ -1,0 +1,14 @@
+"Space" = "スペース";
+"Shortcut" = "ショートカット";
+"Empty" = "空の";
+"Use old shortcut" = "古いショートカット設定を使用";
+"Cancel recording" = "入力をキャンセル";
+"Delete current shortcut" = "現在のショートカットを削除";
+"Type shortcut" = "ショートカットを入力してください";
+"Record Shortcut" = "入力する";
+"Click to record shortcut" = "クリックして、ショートカットを記録してください";
+"Command" = "Command";
+"Option" = "Option";
+"Shift" = "Shift";
+"Control" = "Control";
+"-" = "-";

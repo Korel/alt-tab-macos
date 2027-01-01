@@ -1,0 +1,14 @@
+"Space" = "Пробел";
+"Shortcut" = "Сочетание Клавиш";
+"Empty" = "Пусто";
+"Use old shortcut" = "Использовать предыдущее сочетание клавиш";
+"Cancel recording" = "Отменить ввод";
+"Delete current shortcut" = "Удалить текущее сочетание клавиш";
+"Type shortcut" = "Введите сочетание клавиш";
+"Record Shortcut" = "Задать";
+"Click to record shortcut" = "Нажмите, чтобы ввести сочетание клавиш";
+"Command" = "Command";
+"Option" = "Option";
+"Shift" = "Shift";
+"Control" = "Control";
+"-" = "-";

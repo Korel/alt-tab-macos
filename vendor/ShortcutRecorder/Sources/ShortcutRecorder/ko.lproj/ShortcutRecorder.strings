@@ -1,0 +1,14 @@
+"Space" = "스페이스";
+"Shortcut" = "단축키";
+"Empty" = "비어 있음";
+"Use old shortcut" = "예전 단축키 사용";
+"Cancel recording" = "입력 취소";
+"Delete current shortcut" = "현재 단축키 삭제";
+"Type shortcut" = "단축키 입력";
+"Record Shortcut" = "단축키 입력";
+"Click to record shortcut" = "클릭해서 단축키 기록";
+"Command" = "Command";
+"Option" = "Option";
+"Shift" = "Shift";
+"Control" = "Control";
+"-" = "-";

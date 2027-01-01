@@ -1,0 +1,14 @@
+"Space" = "วรรค";
+"Shortcut" = "ปุ่มลัด";
+"Empty" = "ว่างเปล่า";
+"Use old shortcut" = "ใช้ปุ่มลัดเดิม";
+"Cancel recording" = "ยกเลิกการบันทึก";
+"Delete current shortcut" = "ลบปุ่มลัดปัจจุบัน";
+"Type shortcut" = "พิมพ์ปุ่มลัด";
+"Record Shortcut" = "บันทึกปุ่มลัด";
+"Click to record shortcut" = "คลิกเพื่อกำหนดปุ่มลัด";
+"Command" = "Command";
+"Option" = "Option";
+"Shift" = "Shift";
+"Control" = "Control";
+"-" = " - ";
